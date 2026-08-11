@@ -1,0 +1,147 @@
+{
+  "header": {
+    "playerDashboard": "Espace Joueur",
+    "welcomeBack": "Bon retour, {{name}}",
+    "nextMatch": "Prochain match",
+    "upcomingTraining": "Entraînement à venir"
+  },
+  "stats": {
+    "monthlyScore": "Score mensuel",
+    "attendance": "Présence",
+    "myGroup": "Mon groupe",
+    "position": "Poste",
+    "totalMatches": "Total des matchs",
+    "goals": "Buts",
+    "assists": "Passes décisives",
+    "fitnessLevel": "Niveau de forme",
+    "overallRating": "Note globale"
+  },
+  "activity": {
+    "recentActivity": "Activité récente",
+    "matchReport": "Rapport de match",
+    "trainingSummary": "Résumé d'entraînement",
+    "viewAll": "Voir tout"
+  },
+  "status": {
+    "active": "Actif",
+    "injured": "Blessé",
+    "onTrial": "À l'essai"
+  },
+  "session": {
+    "todaysSession": "Séance d'aujourd'hui",
+    "nextSession": "Prochaine séance",
+    "nextSessions": "Prochaines séances",
+    "inProgress": "En cours",
+    "inMinutes": "Dans {{minutes}} min",
+    "inHoursMinutes": "Dans {{hours}} h {{minutes}} min",
+    "inHoursOnly": "Dans {{hours}} h",
+    "personal": "personnel",
+    "viewDetails": "Voir les détails →",
+    "noUpcoming": "Aucune séance à venir",
+    "session": "Séance",
+    "today": "Aujourd'hui",
+    "more": "de plus"
+  },
+  "medical": {
+    "valid": "Certificat médical valide",
+    "expired": "Certificat médical manquant ou expiré"
+  },
+  "categories": {
+    "technical": "Technique",
+    "tactical": "Tactique",
+    "physical": "Physique",
+    "mental": "Mental",
+    "match_prep": "Préparation match",
+    "recovery": "Récupération",
+    "session": "Séance"
+  },
+  "evaluation": {
+    "monthlyReportTitle": "Rapport de {{month}}",
+    "vsGroupAverage": "par rapport à la moyenne du groupe",
+    "above": "au-dessus",
+    "below": "en dessous",
+    "trend": "tendance",
+    "lastMonths": "Ces {{count}} derniers mois",
+    "goalReach": "Objectif : atteindre {{score}}/10",
+    "viewFullReport": "Voir le rapport complet →",
+    "noReportYet": "Aucun rapport ce mois-ci pour l'instant",
+    "evaluateSoon": "Votre entraîneur vous évaluera bientôt",
+    "monthlyEvaluation": "évaluation mensuelle",
+    "strengths": "Forces",
+    "toImprove": "Points à améliorer"
+  },
+  "streak": {
+    "thisWeek": "Cette semaine",
+    "noAttended": "Aucune séance suivie cette semaine",
+    "attendedCount_one": "1 séance suivie cette semaine",
+    "attendedCount_other": "{{count}} séances suivies cette semaine"
+  },
+  "exercises": {
+    "personalExercises": "Exercices personnels qui vous sont assignés",
+    "viewAll": "Voir tous les exercices personnels →"
+  },
+  "quickAccess": {
+    "title": "Accès rapide",
+    "myTraining": "Mon Entraînement",
+    "myTrainingDesc": "Séances & exercices",
+    "performance": "Performance",
+    "performanceDesc": "Rapport mensuel",
+    "myProfile": "Mon Profil",
+    "myProfileDesc": "Voir & modifier",
+    "settings": "Paramètres",
+    "settingsDesc": "Paramètres du compte"
+  },
+  "alerts": {
+    "injured": "Vous êtes actuellement marqué comme {{status}}. Contactez votre entraîneur.",
+    "lowAttendance": "Votre présence ce mois-ci est de {{percent}}% — inférieure à 75%.",
+    "lowScore": "Votre score ce mois-ci est de {{score}}/10. Continuez vos efforts !"
+  },
+  "motivation": {
+    "ready": "Prêt à vous entraîner ? Donnez le meilleur de vous-même aujourd'hui !",
+    "reachedGoal": "Vous avez atteint votre objectif de {{goal}}/10. Exceptionnel !",
+    "nearGoal": "Vous êtes à {{score}}/10 — plus que {{diff}} points de votre objectif de {{goal}}. Continuez ainsi !",
+    "farGoal": "Score : {{score}}/10. Concentrez-vous sur l'entraînement pour atteindre votre objectif de {{goal}}/10 !"
+  },
+  "common": {
+    "failedLoad": "Échec du chargement des données"
+  },
+  "bmi": {
+    "title_rich": "Performance Physique & IMC",
+    "subtitle": "Suivi biométrique et composition corporelle",
+    "imc_score": "Score IMC",
+    "pediatric_notice": "Pour les jeunes de l'académie, l'IMC est évalué en fonction des stades de croissance et du développement physique — et non des seuils stricts pour adultes. Consultez le personnel médical du club pour connaître les percentiles de croissance exacts.",
+    "success_msg": "Mesures mises à jour avec succès !",
+    "weight_increased": "Prise de poids saine +{{delta}}kg",
+    "weight_dropped": "Perte de poids {{delta}}kg",
+    "weight_stable": "Progression athlétique stable, poids inchangé.",
+    "error_msg": "Échec de la mise à jour des mesures.",
+    "update_title": "Mettre à jour la biométrie",
+    "update_desc": "Enregistrez vos dernières mesures pour suivre votre croissance physique et votre développement athlétique.",
+    "height": "Taille (cm)",
+    "weight": "Poids (kg)",
+    "save_update": "Enregistrer",
+    "checkin_title": "Bilan Physique Mensuel Requis",
+    "checkin_subtitle": "Mettez à jour votre taille et votre poids pour suivre votre croissance !",
+    "update_measurements": "Mettre à jour",
+    "categories": {
+      "Severe_Thinness": "Minceur sévère",
+      "Moderate_Thinness": "Minceur modérée",
+      "Mild_Thinness": "Minceur légère",
+      "Normal_Weight": "Poids normal",
+      "Overweight": "Surpoids",
+      "Obese_Class_I": "Obésité modérée",
+      "Obese_Class_II": "Obésité sévère",
+      "Obese_Class_III": "Obésité morbide"
+    },
+    "status": {
+      "Needs_Medical_Review": "Avis médical requis",
+      "Monitor_Nutrition": "Surveiller la nutrition",
+      "Steady_Growth": "Croissance régulière",
+      "Optimal_Weight": "Poids optimal",
+      "Good_Athletic_Balance": "Bon équilibre athlétique",
+      "Adjust_Nutrition": "Ajuster la nutrition",
+      "Review_Diet_Plan": "Revoir le régime alimentaire",
+      "Weight_Management": "Gestion du poids"
+    }
+  }
+}
